@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://ddi7abbd4k4b7"]
+
+[ext_resource type="Script" uid="uid://oepfmbcp3hdv" path="res://jogador.gd" id="1_18kp0"]
+[ext_resource type="Script" uid="uid://ckte1jef43b06" path="res://camera_2d.gd" id="2_gib8o"]
+[ext_resource type="Texture2D" uid="uid://cl1qa03ck83se" path="res://download-removebg-preview.png" id="2_vv0rr"]
+[ext_resource type="Texture2D" uid="uid://mvw7bvmtpdio" path="res://i282364.png" id="3_gib8o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_18kp0"]
+size = Vector2(415, 317)
+
+[node name="CenaPrincipal" type="Node2D" unique_id=571383718]
+
+[node name="Jogador" type="CharacterBody2D" parent="." unique_id=1146726719]
+script = ExtResource("1_18kp0")
+
+[node name="Sprite2D" type="Sprite2D" parent="Jogador" unique_id=472280899]
+z_index = 1
+position = Vector2(-44.252773, -70.582436)
+scale = Vector2(0.6326273, 0.67325497)
+texture = ExtResource("2_vv0rr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Jogador" unique_id=1018924698]
+position = Vector2(-34.5, -83.5)
+shape = SubResource("RectangleShape2D_18kp0")
+
+[node name="Camera2D" type="Camera2D" parent="Jogador" unique_id=2077926514]
+script = ExtResource("2_gib8o")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=654003066]
+position = Vector2(228.00005, 113.5)
+scale = Vector2(1.6471777, 1.6612904)
+texture = ExtResource("3_gib8o")
